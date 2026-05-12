@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K A Somanath | Demand & Supply Planning Specialist | Dubai, UAE</title>
+<meta name="description" content="K A Somanath — Demand & Supply Planning Specialist with 8+ years across FMCG, Retail & Distribution. Managing $14.1M monthly order portfolio. Based in Dubai, UAE.">
+<meta name="keywords" content="Demand Planning, Supply Chain, FMCG, Retail Operations, Dubai, UAE, SAP, Oracle NetSuite, Procurement, Sales Operations">
+<meta property="og:title" content="K A Somanath | Supply Chain & Operations Leader">
+<meta property="og:description" content="8+ years of FMCG & Retail expertise. $14.1M portfolio. 22,039 stores. Dubai, UAE.">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0a0e1a;
+    --navy2: #111827;
+    --card: #141b2d;
+    --card2: #1a2338;
+    --border: rgba(99,130,220,0.18);
+    --border2: rgba(99,130,220,0.08);
+    --accent: #4f8ef7;
+    --accent2: #7ab4ff;
+    --gold: #f0b429;
+    --teal: #2dd4c7;
+    --text: #e8eaf2;
+    --muted: #8892aa;
+    --faint: #3a4460;
+    --font-head: 'Syne', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    background: var(--navy);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* NOISE TEXTURE OVERLAY */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.4;
+  }
+
+  /* GRID BACKGROUND */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: linear-gradient(rgba(79,142,247,0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(79,142,247,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 1.1rem 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.4s ease;
+  }
+  nav.scrolled {
+    background: rgba(10,14,26,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border2);
+    padding: 0.85rem 2.5rem;
+  }
+  .nav-logo {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta {
+    background: var(--accent);
+    color: #fff !important;
+    padding: 0.45rem 1.2rem;
+    border-radius: 6px;
+    font-size: 0.82rem !important;
+    font-weight: 500 !important;
+    transition: opacity 0.2s !important;
+  }
+  .nav-cta:hover { opacity: 0.85; color: #fff !important; }
+
+  /* SECTIONS */
+  section { position: relative; z-index: 1; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 8rem 2.5rem 5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .hero-inner { max-width: 780px; }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(79,142,247,0.1);
+    border: 1px solid rgba(79,142,247,0.25);
+    border-radius: 100px;
+    padding: 0.35rem 1rem;
+    font-size: 0.78rem;
+    color: var(--accent2);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.2s forwards;
+  }
+  .badge-dot {
+    width: 6px; height: 6px;
+    background: var(--teal);
+    border-radius: 50%;
+    animation: pulse 2s ease infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.4); }
+  }
+  .hero h1 {
+    font-family: var(--font-head);
+    font-size: clamp(3rem, 7vw, 5.2rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: #fff;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.4s forwards;
+    margin-bottom: 0.3rem;
+  }
+  .hero h1 span { color: var(--accent); }
+  .hero-role {
+    font-family: var(--font-head);
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-weight: 400;
+    color: var(--muted);
+    margin-bottom: 1.8rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.55s forwards;
+  }
+  .hero-role strong { color: var(--teal); font-weight: 600; }
+  .hero-desc {
+    font-size: 1.05rem;
+    color: var(--muted);
+    max-width: 600px;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.7s forwards;
+  }
+  .hero-stats {
+    display: flex;
+    gap: 2.5rem;
+    margin-bottom: 2.8rem;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.85s forwards;
+  }
+  .hero-stat { display: flex; flex-direction: column; }
+  .hero-stat .num {
+    font-family: var(--font-head);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+  }
+  .hero-stat .num span { color: var(--accent); }
+  .hero-stat .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.07em; }
+  .hero-divider { width: 1px; background: var(--faint); align-self: stretch; }
+  .hero-btns {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 1s forwards;
+  }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: var(--accent);
+    color: #fff;
+    padding: 0.8rem 1.8rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.25s;
+    border: none; cursor: pointer;
+  }
+  .btn-primary:hover { background: var(--accent2); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(79,142,247,0.3); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: transparent;
+    color: var(--text);
+    padding: 0.8rem 1.8rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 400;
+    border: 1px solid var(--border);
+    transition: all 0.25s;
+  }
+  .btn-secondary:hover { border-color: var(--accent); color: var(--accent2); transform: translateY(-2px); }
+
+  /* HERO GLOW */
+  .hero-glow {
+    position: absolute;
+    top: 10%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(79,142,247,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* SECTION COMMON */
+  .section-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 6rem 2.5rem;
+  }
+  .section-label {
+    font-size: 0.75rem;
+    color: var(--accent);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+  }
+  .section-title {
+    font-family: var(--font-head);
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+  .section-sub {
+    font-size: 1rem;
+    color: var(--muted);
+    max-width: 560px;
+    margin-bottom: 3.5rem;
+    line-height: 1.75;
+  }
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border), transparent);
+    margin: 0;
+  }
+
+  /* ABOUT */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .about-text p {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.85;
+    margin-bottom: 1.2rem;
+  }
+  .about-text p strong { color: var(--text); font-weight: 500; }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .stat-card {
+    background: var(--card);
+    border: 1px solid var(--border2);
+    border-radius: 12px;
+    padding: 1.4rem 1.2rem;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  .stat-card:hover { border-color: var(--border); transform: translateY(-3px); }
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), var(--teal));
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .stat-card:hover::before { opacity: 1; }
+  .stat-num {
+    font-family: var(--font-head);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+  .stat-label {
+    font-size: 0.78rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+  }
+
+  /* EXPERIENCE TIMELINE */
+  .timeline { position: relative; padding-left: 2.5rem; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--accent), var(--teal), transparent);
+  }
+  .timeline-item {
+    position: relative;
+    margin-bottom: 3rem;
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: all 0.6s ease;
+  }
+  .timeline-item.visible { opacity: 1; transform: translateX(0); }
+  .timeline-dot {
+    position: absolute;
+    left: -2.5rem;
+    top: 6px;
+    width: 13px;
+    height: 13px;
+    background: var(--navy);
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    transition: background 0.3s, box-shadow 0.3s;
+  }
+  .timeline-item:hover .timeline-dot {
+    background: var(--accent);
+    box-shadow: 0 0 16px rgba(79,142,247,0.5);
+  }
+  .timeline-card {
+    background: var(--card);
+    border: 1px solid var(--border2);
+    border-radius: 14px;
+    padding: 1.8rem 2rem;
+    transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    cursor: default;
+  }
+  .timeline-card:hover {
+    border-color: rgba(79,142,247,0.3);
+    transform: translateX(5px);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.3);
+  }
+  .tc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+  }
+  .tc-role {
+    font-family: var(--font-head);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #fff;
+  }
+  .tc-date {
+    font-size: 0.78rem;
+    color: var(--accent);
+    background: rgba(79,142,247,0.1);
+    border: 1px solid rgba(79,142,247,0.2);
+    border-radius: 100px;
+    padding: 0.2rem 0.75rem;
+    white-space: nowrap;
+  }
+  .tc-company {
+    font-size: 0.88rem;
+    color: var(--teal);
+    margin-bottom: 1.1rem;
+    font-weight: 400;
+  }
+  .tc-bullets {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+  .tc-bullets li {
+    font-size: 0.9rem;
+    color: var(--muted);
+    padding-left: 1.2rem;
+    position: relative;
+    line-height: 1.65;
+  }
+  .tc-bullets li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 0.7rem;
+    top: 0.2rem;
+  }
+  .tc-bullets li strong { color: var(--text); font-weight: 500; }
+  .tc-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 1.1rem;
+  }
+  .tc-tag {
+    font-size: 0.73rem;
+    color: var(--muted);
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border2);
+    border-radius: 4px;
+    padding: 0.2rem 0.6rem;
+    letter-spacing: 0.03em;
+  }
+
+  /* SKILLS */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  .skill-category {
+    background: var(--card);
+    border: 1px solid var(--border2);
+    border-radius: 14px;
+    padding: 1.6rem;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  .skill-category:hover { border-color: var(--border); transform: translateY(-3px); }
+  .sc-title {
+    font-family: var(--font-head);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent2);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .sc-title::before {
+    content: '';
+    display: inline-block;
+    width: 6px; height: 6px;
+    background: var(--teal);
+    border-radius: 50%;
+  }
+  .skill-bar-row {
+    margin-bottom: 0.9rem;
+  }
+  .skill-bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.83rem;
+    color: var(--muted);
+    margin-bottom: 0.35rem;
+  }
+  .skill-bar-label span:last-child { color: var(--accent); }
+  .skill-bar-track {
+    height: 4px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 100px;
+    overflow: hidden;
+  }
+  .skill-bar-fill {
+    height: 100%;
+    border-radius: 100px;
+    background: linear-gradient(90deg, var(--accent), var(--teal));
+    width: 0;
+    transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* ACHIEVEMENTS */
+  .achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 1.5rem;
+  }
+  .ach-card {
+    background: var(--card);
+    border: 1px solid var(--border2);
+    border-radius: 14px;
+    padding: 2rem 1.8rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.35s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease, border-color 0.3s, box-shadow 0.3s;
+  }
+  .ach-card.visible { opacity: 1; transform: translateY(0); }
+  .ach-card:hover {
+    border-color: rgba(79,142,247,0.3);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+  }
+  .ach-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .ach-card:hover::after { opacity: 0.6; }
+  .ach-icon {
+    width: 44px; height: 44px;
+    background: rgba(79,142,247,0.12);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    margin-bottom: 1.2rem;
+  }
+  .ach-metric {
+    font-family: var(--font-head);
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+  .ach-title {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 0.6rem;
+  }
+  .ach-desc {
+    font-size: 0.85rem;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  /* EDUCATION & CERTS */
+  .edu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+  .edu-card {
+    background: var(--card);
+    border: 1px solid var(--border2);
+    border-radius: 14px;
+    padding: 1.8rem;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  .edu-card:hover { border-color: var(--border); transform: translateY(-3px); }
+  .edu-type {
+    font-size: 0.73rem;
+    color: var(--teal);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+  .edu-degree {
+    font-family: var(--font-head);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 0.3rem;
+  }
+  .edu-school {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.8rem;
+  }
+  .edu-year {
+    font-size: 0.78rem;
+    color: var(--accent);
+    background: rgba(79,142,247,0.1);
+    border: 1px solid rgba(79,142,247,0.2);
+    border-radius: 100px;
+    padding: 0.2rem 0.75rem;
+    display: inline-block;
+  }
+  .cert-list { display: flex; flex-direction: column; gap: 0.8rem; }
+  .cert-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--card2);
+    border: 1px solid var(--border2);
+    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    transition: border-color 0.3s;
+  }
+  .cert-item:hover { border-color: var(--border); }
+  .cert-dot {
+    width: 8px; height: 8px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .cert-name {
+    font-size: 0.88rem;
+    color: var(--text);
+    flex: 1;
+  }
+  .cert-date {
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+
+  /* CONTACT */
+  .contact-section { background: var(--card2); border-top: 1px solid var(--border2); border-bottom: 1px solid var(--border2); }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .contact-info h2 {
+    font-family: var(--font-head);
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 1rem;
+  }
+  .contact-info p { color: var(--muted); font-size: 1rem; line-height: 1.75; margin-bottom: 2rem; }
+  .contact-links { display: flex; flex-direction: column; gap: 0.8rem; }
+  .contact-link {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+  }
+  .contact-link:hover { color: var(--accent2); }
+  .cl-icon {
+    width: 36px; height: 36px;
+    background: rgba(79,142,247,0.1);
+    border: 1px solid rgba(79,142,247,0.2);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+  }
+  .contact-form-wrap {
+    background: var(--card);
+    border: 1px solid var(--border2);
+    border-radius: 16px;
+    padding: 2.2rem;
+  }
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .form-group { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+  .form-group:last-of-type { margin-bottom: 0; }
+  .form-group label { font-size: 0.78rem; color: var(--muted); letter-spacing: 0.04em; }
+  .form-group input, .form-group textarea {
+    background: var(--navy2);
+    border: 1px solid var(--border2);
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+    font-weight: 300;
+    width: 100%;
+  }
+  .form-group input:focus, .form-group textarea:focus { border-color: var(--accent); }
+  .form-group textarea { resize: vertical; min-height: 100px; }
+  .form-submit-btn {
+    width: 100%;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.85rem 1.5rem;
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 1.2rem;
+    transition: all 0.25s;
+  }
+  .form-submit-btn:hover { background: var(--accent2); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(79,142,247,0.3); }
+
+  /* FOOTER */
+  footer {
+    position: relative;
+    z-index: 1;
+    padding: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--border2);
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .footer-brand {
+    font-family: var(--font-head);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .footer-copy { font-size: 0.8rem; color: var(--faint); }
+  .footer-links { display: flex; gap: 1.5rem; }
+  .footer-links a { font-size: 0.82rem; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--accent2); }
+
+  /* SCROLL ANIMATIONS */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* LOADING */
+  #loader {
+    position: fixed;
+    inset: 0;
+    background: var(--navy);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+  }
+  #loader.hidden { opacity: 0; visibility: hidden; }
+  .loader-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .loader-name {
+    font-family: var(--font-head);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+  .loader-bar-track {
+    width: 200px;
+    height: 2px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 100px;
+    overflow: hidden;
+  }
+  .loader-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), var(--teal));
+    border-radius: 100px;
+    width: 0;
+    animation: loadBar 1.2s ease 0.3s forwards;
+  }
+  @keyframes loadBar {
+    to { width: 100%; }
+  }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    nav.scrolled { padding: 0.75rem 1.5rem; }
+    .nav-links { display: none; }
+    .hero { padding: 7rem 1.5rem 4rem; }
+    .hero-stats { gap: 1.5rem; }
+    .section-wrap { padding: 4.5rem 1.5rem; }
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .edu-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .form-row { grid-template-columns: 1fr; }
+    footer { flex-direction: column; align-items: flex-start; padding: 2rem 1.5rem; }
+    .timeline { padding-left: 1.8rem; }
+  }
+
+  /* TYPING CURSOR */
+  .cursor {
+    display: inline-block;
+    width: 3px;
+    height: 0.85em;
+    background: var(--accent);
+    margin-left: 3px;
+    vertical-align: middle;
+    animation: blink 1s step-end infinite;
+  }
+  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-name">K A Somanath</div>
+    <div class="loader-bar-track"><div class="loader-bar"></div></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">KAS</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#achievements">Impact</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">
+        <div class="badge-dot"></div>
+        Available for new opportunities · Dubai, UAE
+      </div>
+      <h1>K A<br><span>Somanath</span></h1>
+      <p class="hero-role">
+        <strong id="typing-text">Demand & Supply Planning Specialist</strong><span class="cursor"></span>
+      </p>
+      <p class="hero-desc">
+        8+ years driving supply chain excellence across FMCG, Retail & Distribution in India and the UAE.
+        Managing a <strong style="color: var(--text);">$14.1M monthly order portfolio</strong> and
+        a legacy of leading <strong style="color: var(--text);">22,000+ store networks</strong> with precision.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="num">$14.1<span>M</span></span>
+          <span class="label">Monthly Portfolio</span>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <span class="num">22<span>K+</span></span>
+          <span class="label">Stores Managed</span>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <span class="num">784</span>
+          <span class="label">Team Members Led</span>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <span class="num">8<span>+</span></span>
+          <span class="label">Years Experience</span>
+        </div>
+      </div>
+      <div class="hero-btns">
+        <a href="mailto:kasomanath098@gmail.com" class="btn-primary">
+          ✉ Get In Touch
+        </a>
+        <a href="https://www.linkedin.com/in/kasomanath1998" target="_blank" class="btn-secondary">
+          ↗ LinkedIn Profile
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-wrap">
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">Where Strategy Meets<br>Operational Excellence</h2>
+        <p>I'm a supply chain and operations professional who bridges the gap between <strong>data-driven planning</strong> and on-the-ground execution. Currently based in Dubai, I manage a $14.1M monthly order portfolio at Milele FZE — keeping 134 SKUs flowing smoothly across procurement, forecasting, and inventory.</p>
+        <p>Before the UAE, I spent years scaling retail operations for <strong>ITC Limited</strong>, overseeing 22,039 stores across Kerala and Karnataka, commanding a 784-member field force, and driving measurable lifts in category performance for India's most demanding FMCG market.</p>
+        <p>My toolkit spans SAP, Oracle NetSuite, Zoho, Power BI, and Advanced Excel — but what truly sets me apart is the ability to <strong>translate complex supply data into clear commercial decisions</strong> that move businesses forward.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-num">134</span>
+          <span class="stat-label">SKUs Managed</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">28%</span>
+          <span class="stat-label">Shelf Share Increase</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">16%</span>
+          <span class="stat-label">Category Sales Uplift</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Global Brands Served</span>
+        </div>
+        <div class="stat-card" style="grid-column: span 2;">
+          <span class="stat-num" style="font-size: 1.5rem;">P&G · ITC · Nestlé · Milele · Godrej</span>
+          <span class="stat-label">Industry Portfolio</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-wrap">
+    <p class="section-label reveal">Career Timeline</p>
+    <h2 class="section-title reveal">Professional Experience</h2>
+    <p class="section-sub reveal">A decade of progressive leadership across supply chain, retail operations, and category management in India and the UAE.</p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tc-header">
+            <span class="tc-role">Demand & Supply Planning Specialist</span>
+            <span class="tc-date">Oct 2024 – Present</span>
+          </div>
+          <div class="tc-company">Milele FZE · Dubai, UAE</div>
+          <ul class="tc-bullets">
+            <li>Manage end-to-end demand and supply planning for a <strong>134-SKU portfolio with $14.1M monthly order volume</strong>, ensuring optimal inventory levels and zero critical stockouts.</li>
+            <li>Generate and refine demand forecasts using historical sales data, market trends, and pipeline inputs — directly driving procurement decisions and replenishment cycles.</li>
+            <li>Deploy <strong>SAP, Oracle NetSuite, Zoho & Power BI</strong> to build dashboards tracking forecast accuracy, stock cover, supplier lead times, and inventory turnover.</li>
+            <li>Collaborate with Sales, Supply Chain, Procurement & Finance to synchronise supply plans with commercial objectives and seasonal demand shifts.</li>
+            <li>Drive continuous improvement in planning processes — reducing excess stock holdings and improving working capital efficiency across the supply chain.</li>
+          </ul>
+          <div class="tc-tags">
+            <span class="tc-tag">Demand Planning</span><span class="tc-tag">SAP</span><span class="tc-tag">Oracle NetSuite</span>
+            <span class="tc-tag">Inventory Optimisation</span><span class="tc-tag">Power BI</span><span class="tc-tag">Zoho</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tc-header">
+            <span class="tc-role">Regional Manager – In-Store Marketing & Operations</span>
+            <span class="tc-date">Apr 2022 – Aug 2024</span>
+          </div>
+          <div class="tc-company">ITC Limited · Bengaluru, India · Region: Kerala & Karnataka</div>
+          <ul class="tc-bullets">
+            <li>Directed retail operations across <strong>22,039 stores</strong> (Kerala: 8,756 | Karnataka: 13,283), managing a <strong>784-member field force</strong> of merchandisers, supervisors, and area managers.</li>
+            <li>Spearheaded the successful market launch of <strong>YogaBar & Mom's Magic Ghee Roasted Cashew Cookies</strong> across key retail channels, accelerating brand visibility and sales from day one.</li>
+            <li>Optimised category assortment, planogram compliance, and POSM deployment — achieving consistent share-of-shelf gains and product offtake improvements across both states.</li>
+            <li>Managed procurement of in-store marketing materials and field operations budgets across a geographically diverse retail network.</li>
+          </ul>
+          <div class="tc-tags">
+            <span class="tc-tag">Retail Operations</span><span class="tc-tag">Field Force Management</span>
+            <span class="tc-tag">Category Management</span><span class="tc-tag">Trade Marketing</span><span class="tc-tag">POSM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tc-header">
+            <span class="tc-role">Senior Manager – In-Store Marketing & Category Operations</span>
+            <span class="tc-date">Aug 2020 – Mar 2022</span>
+          </div>
+          <div class="tc-company">ITC Limited · Chennai, India</div>
+          <ul class="tc-bullets">
+            <li>Achieved a <strong>28% increase in share of shelf</strong> within just 4–6 months through data-driven visibility strategies, optimised planogram execution, and precision POSM placement.</li>
+            <li>Delivered a <strong>16% uplift in category sales</strong> through targeted shopper marketing initiatives and strategic in-store brand activation.</li>
+            <li>Led and developed a team of <strong>246 merchandisers</strong>, driving flawless execution standards and performance accountability across multiple retail formats.</li>
+            <li>Built cross-functional collaboration frameworks with Sales, Supply Chain & Marketing to ensure seamless NPL execution and promotional campaign delivery.</li>
+          </ul>
+          <div class="tc-tags">
+            <span class="tc-tag">Shopper Marketing</span><span class="tc-tag">Planogram</span>
+            <span class="tc-tag">Team Leadership</span><span class="tc-tag">Sales Growth</span><span class="tc-tag">NPL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tc-header">
+            <span class="tc-role">Assistant Category Manager – Modern Trade (Noodles & Cereal)</span>
+            <span class="tc-date">Jun 2019 – Jul 2020</span>
+          </div>
+          <div class="tc-company">Nestlé India · Ernakulam, Kerala</div>
+          <ul class="tc-bullets">
+            <li>Managed category planning and execution for <strong>Noodles and Cereal product lines</strong> across modern trade channels, supporting revenue growth and shelf performance targets.</li>
+            <li>Conducted market analysis, sales forecasting, and promotional planning to identify category growth opportunities and strengthen competitive shelf positioning.</li>
+            <li>Supported NPL planning, pricing strategy, and planogram design — driving consumer engagement and shelf offtake rates.</li>
+          </ul>
+          <div class="tc-tags">
+            <span class="tc-tag">Category Planning</span><span class="tc-tag">Forecasting</span>
+            <span class="tc-tag">Modern Trade</span><span class="tc-tag">Nestlé</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tc-header">
+            <span class="tc-role">Brand Promoter</span>
+            <span class="tc-date">Jan 2018 – Apr 2019</span>
+          </div>
+          <div class="tc-company">Procter & Gamble · Kochi, Kerala</div>
+          <ul class="tc-bullets">
+            <li>Managed brand activation across <strong>3 LuLu Hypermarket</strong> locations on weekly rotation, driving product visibility and consumer engagement.</li>
+            <li>Provided real-time market intelligence on consumer preferences, competitor activity, and trends — informing regional sales strategy.</li>
+          </ul>
+          <div class="tc-tags">
+            <span class="tc-tag">Brand Activation</span><span class="tc-tag">P&G</span><span class="tc-tag">LuLu Hypermarket</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tc-header">
+            <span class="tc-role">Merchandiser</span>
+            <span class="tc-date">Jun 2016 – Dec 2017</span>
+          </div>
+          <div class="tc-company">Godrej Consumer Products Limited · Kochi, Kerala</div>
+          <ul class="tc-bullets">
+            <li>Executed in-store merchandising standards across retail outlets — product display, stock replenishment, and full planogram compliance.</li>
+            <li>Built strong relationships with store managers to consistently secure prime shelf positions and support brand visibility objectives.</li>
+          </ul>
+          <div class="tc-tags">
+            <span class="tc-tag">Merchandising</span><span class="tc-tag">Godrej</span><span class="tc-tag">Planogram Compliance</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-wrap">
+    <p class="section-label reveal">Expertise</p>
+    <h2 class="section-title reveal">Skills & Tools</h2>
+    <p class="section-sub reveal">A cross-functional skill set spanning supply chain technology, analytics, operations, and commercial strategy.</p>
+
+    <div class="skills-grid">
+      <div class="skill-category reveal">
+        <div class="sc-title">Supply Chain & Planning</div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Demand & Supply Planning</span><span>92%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Inventory Optimisation</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Procurement Coordination</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Demand Forecasting</span><span>88%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div></div>
+      </div>
+      <div class="skill-category reveal">
+        <div class="sc-title">ERP & Technology</div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>SAP</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Oracle NetSuite</span><span>88%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Power BI (Advanced)</span><span>82%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Advanced Excel</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+      </div>
+      <div class="skill-category reveal">
+        <div class="sc-title">Operations & Retail</div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Retail Operations Management</span><span>95%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Category Management</span><span>88%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Trade Marketing</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Planogram Execution</span><span>92%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div></div>
+      </div>
+      <div class="skill-category reveal">
+        <div class="sc-title">Leadership & Strategy</div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Field Force Management</span><span>95%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Cross-functional Collaboration</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>KPI Monitoring & Reporting</span><span>88%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div></div>
+        <div class="skill-bar-row"><div class="skill-bar-label"><span>Market Expansion Planning</span><span>82%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="section-wrap">
+    <p class="section-label reveal">Impact</p>
+    <h2 class="section-title reveal">Key Achievements</h2>
+    <p class="section-sub reveal">Quantified results that define a career of operational excellence and commercial impact.</p>
+
+    <div class="achievements-grid">
+      <div class="ach-card">
+        <div class="ach-icon">📦</div>
+        <div class="ach-metric">$14.1M</div>
+        <div class="ach-title">Monthly Order Portfolio</div>
+        <div class="ach-desc">Managing end-to-end demand & supply planning for 134 SKUs at Milele FZE Dubai with zero critical stockouts and optimal inventory efficiency.</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">🏪</div>
+        <div class="ach-metric">22,039</div>
+        <div class="ach-title">Stores Directed</div>
+        <div class="ach-desc">Oversaw retail operations across Kerala (8,756) and Karnataka (13,283) simultaneously at ITC Limited as Regional Manager.</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">👥</div>
+        <div class="ach-metric">784</div>
+        <div class="ach-title">Field Force Led</div>
+        <div class="ach-desc">Commanded a 784-member team of merchandisers, supervisors, and area managers — delivering best-in-class regional execution standards.</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">📈</div>
+        <div class="ach-metric">+28%</div>
+        <div class="ach-title">Share of Shelf Growth</div>
+        <div class="ach-desc">Achieved a 28% increase in share of shelf across key FMCG categories within just 4–6 months at ITC Limited Chennai through data-driven visibility strategies.</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">💹</div>
+        <div class="ach-metric">+16%</div>
+        <div class="ach-title">Category Sales Uplift</div>
+        <div class="ach-desc">Delivered a 16% uplift in category sales through targeted shopper marketing initiatives, precision POSM deployment, and strategic in-store brand activation.</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">🚀</div>
+        <div class="ach-metric">2</div>
+        <div class="ach-title">Successful Brand Launches</div>
+        <div class="ach-desc">Spearheaded the market entry of YogaBar and Mom's Magic Ghee Roasted Cashew Cookies across key retail channels, driving accelerated visibility and revenue from launch.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-wrap">
+    <p class="section-label reveal">Qualifications</p>
+    <h2 class="section-title reveal">Education & Certifications</h2>
+    <p class="section-sub reveal">Academic foundation and professional development that underpins strategic thinking and operational expertise.</p>
+
+    <div class="edu-grid reveal">
+      <div>
+        <h3 style="font-family: var(--font-head); font-size: 1rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.2rem; font-weight: 500;">Education</h3>
+        <div style="display: flex; flex-direction: column; gap: 1rem;">
+          <div class="edu-card">
+            <div class="edu-type">Postgraduate</div>
+            <div class="edu-degree">Master's Degree</div>
+            <div class="edu-school">Manipal University</div>
+            <span class="edu-year">2022 – 2024</span>
+          </div>
+          <div class="edu-card">
+            <div class="edu-type">Undergraduate</div>
+            <div class="edu-degree">Bachelor of Commerce (B.Com)</div>
+            <div class="edu-school">Mahatma Gandhi University, Kerala</div>
+            <span class="edu-year">2016 – 2019</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-family: var(--font-head); font-size: 1rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.2rem; font-weight: 500;">Certifications</h3>
+        <div class="cert-list">
+          <div class="cert-item">
+            <div class="cert-dot"></div>
+            <span class="cert-name">Product Management</span>
+            <span class="cert-date">LearnTube · Sep 2024</span>
+          </div>
+          <div class="cert-item">
+            <div class="cert-dot"></div>
+            <span class="cert-name">Power BI Advanced</span>
+            <span class="cert-date">LearnTube · Sep 2024</span>
+          </div>
+          <div class="cert-item">
+            <div class="cert-dot"></div>
+            <span class="cert-name">Project Management</span>
+            <span class="cert-date">LearnTube · Feb 2024</span>
+          </div>
+          <div class="cert-item">
+            <div class="cert-dot"></div>
+            <span class="cert-name">Digital Marketing</span>
+            <span class="cert-date">IAB Europe · Jul 2020</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="section-wrap">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p class="section-label">Let's Connect</p>
+        <h2>Open to the Right<br>Opportunity</h2>
+        <p>I'm actively exploring Senior Executive and Manager-level roles in Demand Planning, Supply Chain, Sales Operations, and Retail Operations across the UAE. If you're building something ambitious, let's talk.</p>
+        <div class="contact-links">
+          <a href="mailto:kasomanath098@gmail.com" class="contact-link">
+            <div class="cl-icon">✉</div>
+            kasomanath098@gmail.com
+          </a>
+          <a href="tel:+971508862341" class="contact-link">
+            <div class="cl-icon">📱</div>
+            +971 508 862 341
+          </a>
+          <a href="https://www.linkedin.com/in/kasomanath1998" target="_blank" class="contact-link">
+            <div class="cl-icon">in</div>
+            linkedin.com/in/kasomanath1998
+          </a>
+          <a href="#" class="contact-link">
+            <div class="cl-icon">📍</div>
+            Dubai, United Arab Emirates
+          </a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="contact-form-wrap">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Jane Smith">
+            </div>
+            <div class="form-group">
+              <label>Company</label>
+              <input type="text" placeholder="Noon / MAF / etc.">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="you@company.com">
+          </div>
+          <div class="form-group">
+            <label>Role / Opportunity</label>
+            <input type="text" placeholder="Demand Planning Manager">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell me about the opportunity..."></textarea>
+          </div>
+          <button class="form-submit-btn" onclick="handleSubmit(this)">Send Message →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">K A SOMANATH</div>
+  <div class="footer-copy">© 2025 · Supply Chain & Operations Leader · Dubai, UAE</div>
+  <div class="footer-links">
+    <a href="mailto:kasomanath098@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/kasomanath1998" target="_blank">LinkedIn</a>
+    <a href="tel:+971508862341">Call</a>
+  </div>
+</footer>
+
+<script>
+  // LOADER
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('loader').classList.add('hidden');
+    }, 1400);
+  });
+
+  // STICKY NAV
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // TYPING ANIMATION
+  const roles = [
+    'Demand & Supply Planning Specialist',
+    'Supply Chain Operations Manager',
+    'Sales & Retail Operations Leader',
+    'FMCG Category Management Expert'
+  ];
+  let ri = 0, ci = 0, deleting = false;
+  const el = document.getElementById('typing-text');
+  function type() {
+    const current = roles[ri];
+    if (!deleting) {
+      el.textContent = current.slice(0, ++ci);
+      if (ci === current.length) { deleting = true; setTimeout(type, 2200); return; }
+    } else {
+      el.textContent = current.slice(0, --ci);
+      if (ci === 0) { deleting = false; ri = (ri + 1) % roles.length; }
+    }
+    setTimeout(type, deleting ? 40 : 65);
+  }
+  setTimeout(type, 1800);
+
+  // SCROLL REVEAL
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal, .timeline-item, .ach-card').forEach(el => observer.observe(el));
+
+  // SKILL BARS
+  const barObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+          bar.style.width = bar.dataset.width + '%';
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.skill-category').forEach(el => barObserver.observe(el));
+
+  // STAGGER ACH CARDS
+  const achCards = document.querySelectorAll('.ach-card');
+  const achObs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 100);
+      }
+    });
+  }, { threshold: 0.1 });
+  achCards.forEach(c => achObs.observe(c));
+
+  // FORM SUBMIT
+  function handleSubmit(btn) {
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = '✓ Message Sent!';
+      btn.style.background = '#2dd4c7';
+      setTimeout(() => {
+        btn.textContent = 'Send Message →';
+        btn.style.background = '';
+        btn.disabled = false;
+      }, 3000);
+    }, 1200);
+  }
+</script>
+</body>
+</html>
